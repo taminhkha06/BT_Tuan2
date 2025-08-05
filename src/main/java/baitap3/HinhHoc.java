@@ -6,7 +6,7 @@ package baitap3;
 
 /**
  *
- * @author lap top
+ * @author DELL
  */
 public interface HinhHoc {
     double tinhDienTich();

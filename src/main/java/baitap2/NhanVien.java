@@ -6,7 +6,7 @@ package baitap2;
 
 /**
  *
- * @author lap top
+ * @author DELL
  */
 public abstract class NhanVien {
     protected String hoTen;

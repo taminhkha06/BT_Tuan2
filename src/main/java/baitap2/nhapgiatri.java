@@ -6,7 +6,7 @@ package baitap2;
 
 /**
  *
- * @author lap top
+ * @author DELL
  */
 class nhapgiatri {
 

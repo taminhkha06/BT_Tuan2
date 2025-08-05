@@ -9,7 +9,7 @@ import java.util.Scanner;
 
 /**
  *
- * @author lap top
+ * @author DELL
  */
 public class QuanLyHinhHoc {
     private ArrayList<HinhHoc> danhSachHinhHoc;

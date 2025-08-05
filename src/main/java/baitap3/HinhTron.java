@@ -6,7 +6,7 @@ package baitap3;
 
 /**
  *
- * @author lap top
+ * @author DELL
  */
 public class HinhTron implements HinhHoc {
     private double banKinh; // Radius of the circle

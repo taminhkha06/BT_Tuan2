@@ -2,13 +2,13 @@
  * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
  * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
  */
-package baitaptuan2.baitap1;
+package bt1;
 
 import java.util.Scanner;
 
 /**
  *
- * @author lap top
+ * @author DELL
  */
 import java.util.Scanner; // Đảm bảo đã import Scanner
 

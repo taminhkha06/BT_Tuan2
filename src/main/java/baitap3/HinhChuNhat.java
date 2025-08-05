@@ -6,7 +6,7 @@ package baitap3;
 
 /**
  *
- * @author lap top
+ * @author DELL
  */
 public class HinhChuNhat implements HinhHoc {
     private double chieuDai; 

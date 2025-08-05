@@ -1,11 +1,11 @@
 /*
  * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
  */
-package baitaptuan2.baitap1;
+package bt1;
 
 /**
  *
- * @author lap top
+ * @author DELL
  */
 public class SanPham {
 

@@ -2,7 +2,7 @@
  * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
  * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
  */
-package baitaptuan2.baitap1;
+package bt1;
 
 import java.util.ArrayList;
 import java.util.Collections;
@@ -12,17 +12,15 @@ import java.util.Scanner;
 
 /**
  *
- * @author lap top
+ * @author DELL
  */
-public class ham_main {
+public class program {
 
-    public static void hienThiMenu() {
-        System.out.println("\n--- MENU QUAN LY SAN PHAM ---");
-        System.out.println("1. Nhap thong tin san pham moi");
-        System.out.println("2. Hien thi tat ca san pham");
-        System.out.println("3. San pham gia cao nhat");
-        System.out.println("0. Thoat chuong trinh");
-        System.out.print("Vui long nhap lua chon: ");
+    public static void SanPham() {
+        System.out.println("Nhập thông tin sản phẩm");
+        System.out.println("Hiển thị sản phẩm");
+        System.out.println("Sản phẩm giá cao nhất");
+        System.out.print("Nhập sản phẩm: ");
     }
 
     public static void main(String[] args) {
@@ -30,21 +28,21 @@ public class ham_main {
         try (Scanner luachon = new Scanner(System.in)) { // Đổi tên luachon thành mainScanner để thống nhất và dễ hiểu
             int luaChon; // Biến để lưu lựa chọn của người dùng
             do {
-                hienThiMenu();
+                SanPham();
                 luaChon = luachon.nextInt();
                 luachon.nextLine();
                 switch (luaChon) {
                     case 1 -> {
                         phuongthuc_sp spMoi = phuongthuc_sp.taoSanPhamTuNhapLieu(luachon);
                         danhSachSanPham.add(spMoi);
-                        System.out.println("da them san pham nay");
+                        System.out.println("Sản phẩm đã được thêm !");
                     }
                     case 2 -> {
                         if (danhSachSanPham.isEmpty()) {
-                            System.out.println("Danh sach san pham hien dang rong.");
+                            System.out.println("Danh sách sản phẩm rổng");
                         } else {
                             Collections.sort(danhSachSanPham, Comparator.comparingDouble(phuongthuc_sp::getGia).reversed());
-                            System.out.println("\n--- DANH SACH SAN PHAM (Sap xep theo gia giam dan) ---");
+                            System.out.println("Sản phẩm giảm dần");
                             for (int i = 0; i < danhSachSanPham.size(); i++) {
                                 System.out.println((i + 1) + ". " + danhSachSanPham.get(i));
                             }

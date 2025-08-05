@@ -6,7 +6,7 @@ package baitap2;
 
 /**
  *
- * @author lap top
+ * @author DELL
  */
 public class NhanVienVanPhong extends NhanVien {
     private final int soNgayLamViec;

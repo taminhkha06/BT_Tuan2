@@ -11,7 +11,7 @@ import java.util.Map;
 
 /**
  *
- * @author lap top
+ * @author DELL
  */
 public class QuanLySach {
     private List<Sach> danhSachSach; // Nơi lưu trữ tất cả sách
